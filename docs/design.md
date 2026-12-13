@@ -54,7 +54,9 @@ Programs are loaded at `0000` and execution starts there.
 `cpu-emulator <program.bin> [--trace] [--max-steps N]`
 
 - The default step limit is 100,000.
-- The final state is always printed.
+- The final state is printed whenever execution started, whether it ends at `HLT` or with
+  an error. If nothing runs (bad arguments, or a program file that cannot be loaded), only
+  the error is printed.
 - The exit code is 0 only when `HLT` is reached.
 - `--trace` prints one line per instruction, with the state after executing it:
 

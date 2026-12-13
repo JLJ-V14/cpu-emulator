@@ -22,7 +22,8 @@
       "name": "debug",
       "configurePreset": "default",
       "configuration": "Debug",
-      "output": { "outputOnFailure": true }
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
     }
   ]
 }

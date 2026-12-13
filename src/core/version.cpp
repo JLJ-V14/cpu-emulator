@@ -3,7 +3,7 @@
 namespace cpu_emulator {
 
 std::string_view version() {
-    return "0.1.0";
+    return CPU_EMULATOR_VERSION;  // Defined by CMake from the project version.
 }
 
 }  // namespace cpu_emulator
